@@ -60,6 +60,13 @@ Actualmente estoy trabajando en proyectos que me permitan demostrar mis habilida
 
 Próximamente encontrarás aquí mis principales proyectos.
 
+### 💡 Mi filosofía
+
+Creo en el aprendizaje continuo, la resolución de problemas y el desarrollo de soluciones tecnológicas que generen valor.
+
+⭐ ¡Gracias por visitar mi perfil!
+
+
 ## 📫 Contacto
 
 - LinkedIn: [Mi perfil profesional](https://www.linkedin.com/in/andres-garcia-ba3a79286/)
