@@ -1,2 +1,55 @@
-# Dilan-Garcia
-Personal profile and software development portfolio.
+
+# ¡Hola! Soy Dilan García 👋
+
+### Desarrollador de Software Junior | Estudiante de Ingeniería de Software
+
+💻 Interesado en el desarrollo de aplicaciones web, soluciones backend y automatización de procesos.
+
+Soy estudiante de Ingeniería de Software en Bogotá, Colombia, con experiencia en soporte de TI, desarrollo de software, bases de datos y automatización de procesos.
+
+Me gusta resolver problemas reales mediante la tecnología, desarrollar soluciones funcionales y mejorar continuamente mis habilidades de programación.
+
+## 🚀 Sobre mí
+
+- 🎓 Estudiante de Ingeniería de Software.
+- 💻 Desarrollador de Software Junior.
+- ⚙️ Experiencia en soporte TI y automatización de procesos.
+- 🌱 En constante aprendizaje y crecimiento profesional.
+- 📍 Bogotá, Colombia.
+
+## 🛠️ Tecnologías y herramientas
+
+### Lenguajes de programación
+- JavaScript
+- PHP
+- Java
+- SQL
+
+### Herramientas y plataformas
+- Git y GitHub
+- Google Apps Script
+- MySQL
+- Visual Studio Code
+
+## 🎯 Objetivos actuales
+
+- Desarrollar proyectos prácticos de software.
+- Fortalecer mis conocimientos en desarrollo backend.
+- Crear APIs REST y aplicaciones web.
+- Construir un portafolio profesional de desarrollo.
+- Aplicar buenas prácticas de programación y diseño de software.
+
+## 📂 Proyectos destacados
+
+Actualmente estoy trabajando en proyectos que me permitan demostrar mis habilidades, conocimientos y experiencia en desarrollo de software.
+
+Próximamente encontrarás aquí mis principales proyectos.
+
+## 📫 Contacto
+
+- LinkedIn: [Mi perfil profesional](https://www.linkedin.com/in/andres-garcia-ba3a79286/)
+- GitHub: [DAGA0705](https://github.com/DAGA0705)
+
+---
+
+⭐ ¡Gracias por visitar mi perfil!
