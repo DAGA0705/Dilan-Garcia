@@ -17,19 +17,27 @@ Me gusta resolver problemas reales mediante la tecnología, desarrollar solucion
 - 🌱 En constante aprendizaje y crecimiento profesional.
 - 📍 Bogotá, Colombia.
 
+
 ## 🛠️ Tecnologías y herramientas
 
 ### Lenguajes de programación
-- JavaScript
-- PHP
-- Java
-- SQL
 
-### Herramientas y plataformas
-- Git y GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,php,mysql" />
+</p>
+
+### Herramientas de desarrollo
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### Otras tecnologías
+
 - Google Apps Script
-- MySQL
-- Visual Studio Code
+- Desarrollo de APIs REST
+- Automatización de procesos
+
 
 ## 🎯 Objetivos actuales
 
