@@ -37,6 +37,13 @@ Me gusta resolver problemas reales mediante la tecnología, desarrollar solucion
 - Google Apps Script
 - Desarrollo de APIs REST
 - Automatización de procesos
+ 
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DAGA0705&show_icons=true&theme=tokyonight&locale=es" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DAGA0705&layout=compact&theme=tokyonight&locale=es" />
+</p>
 
 
 ## 🎯 Objetivos actuales
